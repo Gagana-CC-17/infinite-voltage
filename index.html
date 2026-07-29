@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Guru Purnima</title>
+
+<style>
+body{
+background:#000;
+color:#00ff00;
+font-family:monospace;
+padding:30px;
+font-size:22px;
+}
+#text{
+white-space:pre-line;
+}
+</style>
+
+</head>
+
+<body>
+
+<div id="text"></div>
+
+<script>
+
+const lines=[
+"$ ./guru_purnima.exe",
+"",
+"Loading Physics...",
+"Loading Gratitude...",
+"",
+"██████████████ 100%",
+"",
+"Teacher Found ✓",
+"",
+"⚡ You are the Voltage that energized our curiosity.",
+"🛡️ You became the Resistance that strengthened our determination.",
+"🔋 Your patience stored hope like a perfect Capacitor.",
+"💡 Because of you, formulas became understanding.",
+"🙏 Happy Guru Purnima, Sir."
+];
+
+let i=0;
+
+function type(){
+
+if(i<lines.length){
+
+document.getElementById("text").innerHTML+=lines[i]+"\n";
+
+i++;
+
+setTimeout(type,900);
+
+}
+
+}
+
+type();
+
+</script>
+
+</body>
+</html>
